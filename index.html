@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Bagnat Survivors</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #d97706;
+      --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121214;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #f59e0b;
+        --border: #2c2c2e;
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .app-badge {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 1.75rem;
+      margin-bottom: 0.6rem;
+    }
+    p {
+      margin-bottom: 0.9rem;
+    }
+    ul {
+      margin: 0.5rem 0 1rem 1.4rem;
+    }
+    li {
+      margin-bottom: 0.45rem;
+    }
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+      font-size: 0.88em;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .hidden {
+      display: none;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <span class="app-badge">BAGNAT SURVIVORS</span>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" id="btn-fr" class="lang-btn active" onclick="setLang('fr')">Français</button>
+        <button type="button" id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- VERSION FRANÇAISE -->
+    <section id="content-fr">
+      <h1>Politique de confidentialité — Bagnat Survivors</h1>
+      <p class="meta">
+        <strong>Dernière mise à jour :</strong> 6 décembre 2026<br>
+        <strong>Développeur :</strong> Emmanuel Serna
+      </p>
+
+      <h2>1. Introduction</h2>
+      <p>La présente politique de confidentialité explique comment l'application mobile <strong>Bagnat Survivors</strong> traite vos informations. Le respect de votre vie privée est une priorité : le jeu a été conçu pour fonctionner sans création de compte, sans publicité et sans suivi publicitaire.</p>
+
+      <h2>2. Données stockées localement sur votre appareil</h2>
+      <p><strong>Bagnat Survivors</strong> sauvegarde votre progression (records de survie, scores, améliorations du Kiosque, cagnotte d'huile d'olive et préférences sonores/haptiques) uniquement en local sur votre iPhone ou iPad via le stockage système d'iOS (<code>UserDefaults</code>).<br>
+      Ces données restent strictement sur votre appareil et ne sont jamais transmises au développeur ni à un serveur externe.</p>
+
+      <h2>3. Intégration d'Apple Game Center</h2>
+      <p>L'application utilise <strong>Apple Game Center</strong> pour proposer des classements et/ou des succès :</p>
+      <ul>
+        <li>Lorsque vous êtes connecté à votre compte Game Center, votre pseudonyme (Alias), votre avatar Game Center et vos scores sont traités directement par Apple afin d'afficher les classements.</li>
+        <li>Le développeur n'a accès qu'aux informations publiques de classement fournies par les API d'Apple et ne stocke aucune donnée personnelle issue de Game Center sur des serveurs tiers.</li>
+        <li>L'utilisation de Game Center est régie par l'<a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank" rel="noopener noreferrer">Engagement de confidentialité d'Apple</a> et les conditions générales des services multimédias Apple. Vous pouvez désactiver Game Center à tout moment dans les réglages de votre appareil iOS (<strong>Réglages &gt; Game Center</strong>).</li>
+      </ul>
+
+      <h2>4. Publicité, analyse et partage avec des tiers</h2>
+      <ul>
+        <li><strong>Aucune publicité :</strong> Bagnat Survivors n'intègre aucun réseau publicitaire.</li>
+        <li><strong>Aucun outil de pistage (Tracking) :</strong> Aucun SDK d'analyse comportementale ou de profilage tiers n'est utilisé.</li>
+        <li><strong>Aucun partage de données :</strong> Aucune donnée personnelle n'est vendue, louée ou partagée avec des tiers.</li>
+      </ul>
+
+      <h2>5. Confidentialité des enfants</h2>
+      <p>L'application est adaptée à tous les publics (classification 4+) et ne collecte volontairement aucune donnée personnelle auprès des utilisateurs, y compris des enfants de moins de 13 ans.</p>
+
+      <h2>6. Vos droits et suppression des données</h2>
+      <p>Vous pouvez supprimer l'intégralité de vos données de jeu locales à tout moment en désinstallant l'application de votre appareil. Pour gérer vos données Game Center, rendez-vous dans <strong>Réglages &gt; Game Center</strong> sur votre appareil iOS.</p>
+
+      <h2>7. Contact</h2>
+      <p>Pour toute question concernant cette politique de confidentialité ou l'application <strong>Bagnat Survivors</strong>, vous pouvez contacter le développeur à l'adresse suivante :<br>
+      <strong>E-mail :</strong> <a href="mailto:chuckbrook@gmail.com">chuckbrook@gmail.com</a></p>
+    </section>
+
+    <!-- ENGLISH VERSION -->
+    <section id="content-en" class="hidden">
+      <h1>Privacy Policy — Bagnat Survivors</h1>
+      <p class="meta">
+        <strong>Last updated:</strong> December 6, 2026<br>
+        <strong>Developer:</strong> Emmanuel Serna
+      </p>
+
+      <h2>1. Introduction</h2>
+      <p>This privacy policy explains how the mobile application <strong>Bagnat Survivors</strong> handles your information. Respecting your privacy is a top priority: the game is designed to work without account creation, without advertising, and without ad tracking.</p>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p><strong>Bagnat Survivors</strong> saves your game progress (survival records, high scores, Kiosk upgrades, olive oil balance, and sound/haptic preferences) strictly locally on your iPhone or iPad using iOS system storage (<code>UserDefaults</code>).<br>
+      This data remains exclusively on your device and is never transmitted to the developer or any external server.</p>
+
+      <h2>3. Apple Game Center Integration</h2>
+      <p>The application uses <strong>Apple Game Center</strong> to provide leaderboards and/or achievements:</p>
+      <ul>
+        <li>When you are signed in to your Game Center account, your nickname (Alias), Game Center avatar, and scores are processed directly by Apple to display leaderboards.</li>
+        <li>The developer only has access to public leaderboard information provided through Apple's APIs and does not store any personal data from Game Center on third-party servers.</li>
+        <li>Use of Game Center is governed by <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a> and the Apple Media Services Terms and Conditions. You can sign out of or disable Game Center at any time in your iOS device settings (<strong>Settings &gt; Game Center</strong>).</li>
+      </ul>
+
+      <h2>4. Advertising, Analytics, and Third-Party Sharing</h2>
+      <ul>
+        <li><strong>No Advertising:</strong> Bagnat Survivors does not integrate any advertising networks.</li>
+        <li><strong>No Tracking Tools:</strong> No third-party behavioral analytics or profiling SDKs are used.</li>
+        <li><strong>No Data Sharing:</strong> No personal data is sold, rented, or shared with third parties.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>The application is suitable for all audiences (rated 4+) and does not knowingly collect any personal data from users, including children under the age of 13.</p>
+
+      <h2>6. Your Rights and Data Deletion</h2>
+      <p>You can delete all of your local game data at any time by uninstalling the application from your device. To manage your Game Center data, go to <strong>Settings &gt; Game Center</strong> on your iOS device.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have any questions regarding this privacy policy or the <strong>Bagnat Survivors</strong> application, you can contact the developer at the following address:<br>
+      <strong>Email:</strong> <a href="mailto:chuckbrook@gmail.com">chuckbrook@gmail.com</a></p>
+    </section>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.getElementById('content-fr').classList.toggle('hidden', isEn);
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-fr').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'fr';
+      document.title = isEn
+        ? 'Privacy Policy — Bagnat Survivors'
+        : 'Politique de confidentialité — Bagnat Survivors';
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('lang') === 'en') {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
