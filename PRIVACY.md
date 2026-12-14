@@ -29,4 +29,4 @@ Vous pouvez supprimer l'intégralité de vos données de jeu locales à tout mom
 
 ## 7. Contact
 Pour toute question concernant cette politique de confidentialité ou l'application **Bagnat Survivors**, vous pouvez contacter le développeur à l'adresse suivante :  
-**E-mail :** `chuckbrook@gmail.com`
+**E-mail :** chuckbrook@gmail.com
